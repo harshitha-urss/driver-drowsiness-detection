@@ -4,7 +4,7 @@ A real-time AI-based driver drowsiness detection system built using **OpenCV, Fl
 
 ---
 
-## 🔴 Live Project Website  
+## Live Project Website  
 https://harshitha-urss.github.io/driver-drowsiness-detection/
 
 ##  Project Demo Video  
