@@ -1,94 +1,243 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Driver Drowsiness Detection System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Universal Driver Drowsiness Detection System</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- HERO SECTION -->
-    <div class="hero">
-        <h1>Universal Driver Drowsiness Detection System</h1>
-        <p>Real-Time Monitoring Using OpenCV, Flask & Haar Cascade</p>
-        <a href="https://github.com/harshitha-urss/driver-drowsiness-detection" class="btn">
-            View Source Code
-        </a>
-    </div>
+    <header class="hero">
+        <div class="hero-content">
 
-    <!-- PROBLEM STATEMENT -->
-    <section>
-        <h2>Problem Statement</h2>
-        <p>
-            Road accidents due to driver fatigue are a major global concern. Continuous monitoring
-            of driver alertness is essential to prevent loss of life. Manual monitoring is not
-            reliable, hence an automated real-time drowsiness detection system is required.
-        </p>
-    </section>
+            <p class="project-label">COMPUTER VISION / REAL-TIME MONITORING</p>
 
-    <!-- DEMO VIDEO -->
-    <section>
-        <h2>Project Demo Video</h2>
+            <h1>Universal Driver Drowsiness Detection System</h1>
 
-        <div style="display:flex; justify-content:center; margin-top:20px;">
-            <iframe width="720" height="405"
-                src="https://www.youtube.com/embed/QTTx1YfluBc"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-            </iframe>
+            <p class="hero-description">
+                Real-Time Driver Monitoring Using OpenCV, Flask
+                and Haar Cascade
+            </p>
+
+            <a href="https://github.com/harshitha-urss/driver-drowsiness-detection"
+               class="btn"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Source Code
+            </a>
+
         </div>
-    </section>
+    </header>
 
-    <!-- SYSTEM ARCHITECTURE -->
-    <section>
-        <h2>System Architecture</h2>
-        <img src="architecture.png" class="image-box architecture-img">
-    </section>
+    <main>
 
-    <!-- WORKING -->
-    <section>
-        <h2>Working Process</h2>
-        <ul>
-            <li>Webcam captures real-time video</li>
-            <li>Face detected using Haar Cascade</li>
-            <li>Eye detection from face region</li>
-            <li>Fatigue score calculated</li>
-            <li>Alarm triggered if eyes closed beyond threshold</li>
-        </ul>
-    </section>
+        <!-- PROBLEM STATEMENT -->
+        <section>
+            <div class="container">
 
-    <!-- TECHNOLOGIES -->
-    <section>
-        <h2>Technologies Used</h2>
-        <div class="tech">
-            Python | OpenCV | Flask | Haar Cascade | Pygame | HTML | CSS | GitHub
-        </div>
-    </section>
+                <h2>Problem Statement</h2>
 
-    <!-- RESULTS -->
-    <section>
-        <h2>Results</h2>
-        <p>
-            The system successfully detects eye closure in real time and triggers an alert sound.
-            It works accurately under normal lighting conditions with minimal CPU usage.
-        </p>
-    </section>
+                <p>
+                    Road accidents caused by driver fatigue are a major
+                    road-safety concern. Continuous monitoring of driver
+                    alertness can help identify signs of drowsiness.
+                    This project explores a computer vision-based approach
+                    that monitors eye activity through a webcam and triggers
+                    an audio alert when prolonged eye closure is detected.
+                </p>
 
-    <!-- REPORT & PPT -->
-    <section>
-        <h2>Project Documents</h2>
-        <a class="btn" href="Report_Drowsiness.pdf">Download Report</a>
-        <a class="btn" href="Drowsiness.pptx">Download PPT</a>
-    </section>
+            </div>
+        </section>
+
+        <!-- DEMO VIDEO -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>Project Demonstration</h2>
+
+                <p class="section-description">
+                    Watch the demonstration of the real-time driver
+                    drowsiness detection system.
+                </p>
+
+                <div class="video-box">
+                    <iframe
+                        src="https://www.youtube.com/embed/QTTx1YfluBc"
+                        title="Driver Drowsiness Detection Project Demonstration"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SYSTEM ARCHITECTURE -->
+        <section>
+            <div class="container">
+
+                <h2>System Architecture</h2>
+
+                <p class="section-description">
+                    Architecture of the driver monitoring and
+                    drowsiness detection system.
+                </p>
+
+                <div class="architecture-container">
+                    <img
+                        src="architecture.png"
+                        alt="System architecture of the Driver Drowsiness Detection System"
+                        class="architecture-img">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- WORKING PROCESS -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>Working Process</h2>
+
+                <p class="section-description">
+                    The system processes webcam video, detects facial and
+                    eye regions, evaluates eye closure and triggers an
+                    audio alert when the configured threshold is exceeded.
+                </p>
+
+                <div class="process-grid">
+
+                    <article class="process-step">
+                        <span class="step-number">01</span>
+                        <h3>Video Capture</h3>
+                        <p>
+                            The webcam captures the driver's
+                            real-time video stream.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">02</span>
+                        <h3>Face Detection</h3>
+                        <p>
+                            Haar Cascade is used to detect the
+                            driver's face in the video frame.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">03</span>
+                        <h3>Eye Detection</h3>
+                        <p>
+                            The system detects the eye regions
+                            within the detected face.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">04</span>
+                        <h3>Drowsiness Evaluation</h3>
+                        <p>
+                            Eye closure is monitored and evaluated
+                            against a configured threshold.
+                        </p>
+                    </article>
+
+                    <article class="process-step">
+                        <span class="step-number">05</span>
+                        <h3>Audio Alert</h3>
+                        <p>
+                            An alarm is triggered when prolonged
+                            eye closure meets the alert condition.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TECHNOLOGIES -->
+        <section>
+            <div class="container">
+
+                <h2>Technologies Used</h2>
+
+                <div class="tech">
+                    <span>Python</span>
+                    <span>OpenCV</span>
+                    <span>Flask</span>
+                    <span>Haar Cascade</span>
+                    <span>Pygame</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>GitHub</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESULTS -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>Results and Observations</h2>
+
+                <p>
+                    The system demonstrates real-time eye-closure
+                    monitoring and triggers an audio alert when the
+                    configured drowsiness threshold is reached.
+                    Its performance depends on factors such as lighting
+                    conditions, camera positioning and visibility of the
+                    driver's face.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- PROJECT DOCUMENTS -->
+        <section>
+            <div class="container">
+
+                <h2>Project Documents</h2>
+
+                <p class="section-description">
+                    Explore the technical report and project presentation.
+                </p>
+
+                <div class="document-links">
+
+                    <a class="btn" href="Report_Drowsiness.pdf" target="_blank">
+                        View Project Report
+                    </a>
+
+                    <a class="btn" href="Drowsiness.pptx" download>
+                        Download Presentation
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
 
     <!-- FOOTER -->
     <footer>
-        <p>Developed by Harshitha M V | AI & ML Engineer</p>
+        <p>Developed by Harshitha M V | AI &amp; ML Engineer</p>
     </footer>
 
-    <!-- ✅ SCRIPT MUST BE AT THE BOTTOM -->
     <script src="script.js"></script>
 
 </body>
